@@ -3,6 +3,7 @@ public class Hellogit{
 
 
 String name = "Prince"; 
-System.out.println("Hello my name is" + name )
+int Age = 23;
+System.out.println("Hello my name is" + name + "and I am " + Age + "years old" );
 }
 }
